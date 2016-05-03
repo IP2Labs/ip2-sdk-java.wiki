@@ -12,7 +12,7 @@ To execute a commerce transaction , do the following
               channelReference.put("Product","AIRTIME");
               
               Map<String,Object> productReference = new HashMap<>();
-# //Phone number of the receiver of airtime
+   ` //Phone number of the receiver of airtime`
             `  productReference.put("PhoneNumber","256777110054");`
               productReference.put("Name", "AIRTIME");
 
