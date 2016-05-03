@@ -8,10 +8,11 @@ To execute a commerce transaction , do the following
 ####Add commerce parameters 
     //Commerce  Params 
            Map<String,Object> channelReference = new HashMap<String, Object>();
-              channelReference.put("PhoneNumber","256777110054");
-              channelReference.put("Message","Airtime for naphlin");
+              channelReference.put("Channel","USSD");
+              channelReference.put("Product","AIRTIME");
               
               Map<String,Object> productReference = new HashMap<>();
+//Phone number of the receiver of airtime
               productReference.put("PhoneNumber","256777110054");
               productReference.put("Name", "AIRTIME");
 
