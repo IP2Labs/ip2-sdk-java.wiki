@@ -6,6 +6,9 @@ Payments have the following functionality
 To execute a payment transaction , do the following 
 ####Create gateway 
     IP2Gateway gateway = new IP2Gateway(Environment.SANDBOX, YOUR_SUBSCRIPTIONID, YOUR_ACCOUNT_ID,YOUR_USERID,YOUR_PASSWORD);
+
+####Add Timeout to your request, By default, the connection timeout and the read timeout is infinite.
+    gateway.setTimeout(boolean setTimeout, readTimeout, connectionTimeout); //setTimeout to true to enable timeout
 ####Add payment parameters 
     //Payment  Params 
               Map<String,Object> paymentReference = new HashMap<>();
